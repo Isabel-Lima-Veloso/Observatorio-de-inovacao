@@ -12,6 +12,10 @@ Este projeto visa desenvolver um observatório digital com dashboards interativo
 
 ♦ [Documentação](https://github.com/user-attachments/files/35719115/Documentacao.Observatorio.pdf)
 
+
+♦ [Apresentação Visual](https://github.com/user-attachments/files/35720271/Slides.-.Observatorio.de.Inovacao.pdf)
+
+
 ♦ [Resumo de desenvolvimento](https://github.com/Isabel-Lima-Veloso/Observatorio-de-inovacao/blob/main/Dashboard.md)
 
 

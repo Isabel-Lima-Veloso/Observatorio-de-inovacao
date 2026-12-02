@@ -22,6 +22,8 @@
 
 
 ## Requisitos
+Os requisitos são as necessidades e condições que o sistema deve atender para cumprir seus objetivos. Eles definem o que será desenvolvido e podem ser divididos em requisitos funcionais (o que o sistema faz) e não funcionais (como o sistema deve funcionar).
+
 
 | Número do Requisito | Requisito Funcionais do Projeto |
 |---------------------|------------------------|
@@ -46,7 +48,9 @@
 | RNF08 | O dashboard deve apresentar tempo de resposta adequado |
 | RNF09 | O dashboard deve permitir o acesso exclusivo de membros cadastrados no ecossistema |
 
-## Backlog do Produto
+## Backlog do Produto do Projeto
+O backlog é uma lista organizada de todas as funcionalidades, melhorias e tarefas que precisam ser desenvolvidas em um projeto. Ele funciona como um planejamento dinâmico, onde as atividades são priorizadas de acordo com sua importância e necessidade.
+
 
 | Rank | Prioridade | ID | User Story | Estimativa | Sprint | Requisitos do Projeto |
 |------|------------|----|------------|------------|--------|-----------------------|

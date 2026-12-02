@@ -3,18 +3,19 @@ Este projeto visa desenvolver um observatório digital com dashboards interativo
 
 <b>Teve seu desenvolvimento durante o 2°Semestre do ano de 2026.</b>
 
+## Minha experiência
+
 
 ## Sumário 
-♦ [Visualizar Dashboard]()
+♦ [Visualizar Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMzRjMjJkZjUtMjUxOC00MTFkLWE5ZGYtMjljOGJlYjA1OTlhIiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9)
 
 
-♦ [Documentação]()
+♦ [Documentação](https://github.com/user-attachments/files/35719115/Documentacao.Observatorio.pdf)
+
+♦ [Resumo de desenvolvimento](https://github.com/Isabel-Lima-Veloso/Observatorio-de-inovacao/blob/main/Dashboard.md)
 
 
-♦ [Resumo de desenvolvimento]()
-
-
-♦ [Informações da organização Scrum do projeto]()
+♦ [Informações da organização Scrum do projeto](https://github.com/Isabel-Lima-Veloso/Observatorio-de-inovacao/blob/main/Organiza%C3%A7%C3%A3o%20Scrum.md)
 
 ## Tecnologias Utilizadas
 <p>
@@ -25,8 +26,6 @@ Este projeto visa desenvolver um observatório digital com dashboards interativo
   <img src="https://github.com/user-attachments/assets/2d09ff6a-58b9-4582-9270-4984dc7b776a" width="48" />
   <img src="https://github.com/user-attachments/assets/ec7f6d82-7c84-4871-9c70-865951236cc5" width="48" />
 </p>
-
-### Minha experiência
 
 ## Equipe
 | GitHub   | Integrantes | Painel de Mapeamento do Ecossistema industrial Regional |

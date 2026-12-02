@@ -8,7 +8,7 @@ Frisa-se que o projeto foi fragmentado em sprints, assegurando alinhamento entre
 <summary>Sprint 1</summary>
   
 ##  Objetivo do MVP
-> > Entregar a primeira versão funcional do dashboard, permitindo visualização inicial dos indicadores essenciais.  
+> Entregar a primeira versão funcional do dashboard, permitindo visualização inicial dos indicadores essenciais.  
 
 ---
 

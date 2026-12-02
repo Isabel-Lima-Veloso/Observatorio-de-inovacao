@@ -1,7 +1,7 @@
 # Observatorio-de-Inovação 
 Este projeto visa desenvolver um observatório digital com dashboards interativos para visualizar e analisar dados sobre as empresas de São José dos Campos. A plataforma permitirá identificar perfis industriais, serviços oferecidos, oportunidades de negócios e informações de contato das organizações, com destaque para o setor aeronáutico. O objetivo é facilitar o acesso a informações estratégicas e apoiar a criação de conexões empresariais e a tomada de decisões na região.
 
-<b>Teve seu desenvolvimento durante o 1°Semestre do ano de 2026.</b>
+<b>Teve seu desenvolvimento durante o 2°Semestre do ano de 2026.</b>
 
 
 ## Sumário 
